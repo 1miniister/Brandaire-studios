@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brandaire Studio · Brand, product and web design</title>
+  <meta name="description" content="Brandaire Studio is a small design studio making brands, apps and websites that people remember.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23d4ff3a'/%3E%3Cpath d='M10.9 7.8v16.4' fill='none' stroke='%230a0a0c' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='19.1' r='5.1' fill='none' stroke='%230a0a0c' stroke-width='3.2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.prod.website-files.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Turns on the scroll animations. If script.js fails to load, the page
+    // is shown without them after 2.5 seconds instead of staying hidden.
+    document.documentElement.classList.add('js');
+    setTimeout(function () {
+      if (!window.__revealReady) document.documentElement.classList.remove('js');
+    }, 2500);
+  </script>
+  <!-- Smooth scrolling library: Lenis 1.3.1 (MIT licence), from the jsDelivr
+       CDN. The page still works if it doesn't load. -->
+  <script id="lenis-script" src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" integrity="sha384-HOhEGwtEOoOqYLe/uKOml49IX3btH2saMNoBxmhl7d8YdSk1Z6UIQpJ20copTA6J" crossorigin="anonymous" async></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<!--
+  PLACEHOLDER MEDIA
+  Every image and the showreel video are loaded straight from the original
+  Vantar template (cdn.prod.website-files.com). They belong to the template's
+  creator, so replace them with the studio's own files before the site goes
+  public. The text is placeholder copy written for Brandaire Studio: edit it
+  freely.
+-->
+
+<!-- Icon sprite: each icon is reused below with <use href="#..."> -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 32 32">
+    <rect width="32" height="32" rx="10" fill="#D4FF3A"/>
+    <path d="M10.9 7.8v16.4" fill="none" stroke="#0A0A0C" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="16" cy="19.1" r="5.1" fill="none" stroke="#0A0A0C" stroke-width="3.2"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16">
+    <path d="M4.5 11.5l7-7M5.75 4.5h5.75v5.75" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-play" viewBox="0 0 48 48">
+    <circle cx="24" cy="24" r="24" fill="#F4F3EE"/>
+    <path d="M20.5 16.8 31.5 24l-11 7.2Z" fill="#0A0A0C"/>
+  </symbol>
+  <symbol id="i-spark" viewBox="0 0 26 26">
+    <path d="M13 0C13.9 7.1 18.9 12.1 26 13C18.9 13.9 13.9 18.9 13 26C12.1 18.9 7.1 13.9 0 13C7.1 12.1 12.1 7.1 13 0Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-star" viewBox="0 0 16 16">
+    <path d="M8 1 9.82 5.89 15.04 6.11 10.95 9.36 12.35 14.39 8 11.5 3.65 14.39 5.05 9.36 0.96 6.11 6.18 5.89Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-quote" viewBox="0 0 48 36">
+    <path d="M0 36V21C0 10.5 5.6 3.2 16.8 0l2.4 5.2C13 7.6 10.2 11.6 9.8 16.8h9.8V36H0Zm28 0V21c0-10.5 5.6-17.8 16.8-21l2.4 5.2C41 7.6 38.2 11.6 37.8 16.8h9.8V36H28Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 16 16">
+    <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 20 20">
+    <path d="M10 16V4.5M4.75 9.75 10 4.5l5.25 5.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<div class="page-wrapper">
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-bar">
+        <a class="logo-link" href="#top" aria-label="Brandaire Studio, back to top">
+          <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="logo-text">brandaire</span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Main">
+          <a class="nav-link" href="about.html">About</a>          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="button" href="contact.html">
+            <span>Let’s talk</span>
+            <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="about.html">About</a>      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =============================== HERO =============================== -->
+    <section class="section-hero">
+      <div class="hero-media" aria-hidden="true">
+        <img class="hero-media-image"
+             src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait.avif"
+             srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait-p-800.avif 800w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait-p-1080.avif 1080w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait.avif 1360w"
+             sizes="(max-width: 479px) 320px, (max-width: 767px) 420px, (max-width: 991px) 520px, 680px"
+             alt="" fetchpriority="high">
+        <div class="hero-fade"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="chip" data-reveal>
+            <span class="chip-dot"></span>
+            <span>Open for new projects in 2027</span>
+          </div>
+
+          <h1 class="hero-heading" data-split style="--d: .08s">
+            <span class="hero-line">Loud ideas,</span>
+            <span class="hero-line">
+              <img class="hero-capsule"
+                   src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1954a7c98ac4b1328_vantar-hero-capsule.avif"
+                   srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1954a7c98ac4b1328_vantar-hero-capsule-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1954a7c98ac4b1328_vantar-hero-capsule.avif 520w"
+                   sizes="(max-width: 479px) 100px, (max-width: 767px) 140px, (max-width: 991px) 180px, 260px"
+                   alt="">
+              made to
+            </span>
+            <span class="hero-line">turn <span class="text-accent">heads.</span></span>
+          </h1>
+
+          <div class="hero-bottom">
+            <div class="hero-intro" data-reveal style="--d: .32s">
+              <p class="text-large">We’re Brandaire, a small, independent design studio that helps founders and growing teams find their voice, then turns it into brands, apps and websites people actually remember.</p>
+              <div class="button-row">
+                <a class="button" href="#contact">
+                  <span>Start a project</span>
+                  <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                </a>
+                <a class="button is-outline" href="#work">
+                  <span>See our work</span>
+                  <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+                </a>
+              </div>
+            </div>
+
+            <div class="stat-row">
+              <div class="stat-card" data-reveal style="--d: .36s">
+                <div class="stat-number">8+</div>
+                <div class="stat-label">years of practice</div>
+              </div>
+              <div class="stat-card is-violet" data-reveal style="--d: .44s">
+                <div class="stat-number">120</div>
+                <div class="stat-label">projects delivered</div>
+              </div>
+              <div class="stat-card" data-reveal style="--d: .52s">
+                <div class="stat-number">5.0</div>
+                <div class="stat-label">average client rating</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="showreel" data-reveal>
+            <img class="showreel-image"
+                 src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f124651fca873b0517_vantar-showreel.avif"
+                 srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f124651fca873b0517_vantar-showreel-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f124651fca873b0517_vantar-showreel-p-800.avif 800w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f124651fca873b0517_vantar-showreel-p-1080.avif 1080w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f124651fca873b0517_vantar-showreel-p-1600.avif 1600w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f124651fca873b0517_vantar-showreel-p-2000.avif 2000w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f124651fca873b0517_vantar-showreel.avif 2400w"
+                 sizes="(max-width: 1440px) 100vw, 1280px"
+                 alt="Close-up of a face lit by green and blue neon light"
+                 loading="lazy">
+            <button class="showreel-tag" type="button" aria-haspopup="dialog" aria-controls="showreel-modal" data-showreel-open>
+              <svg class="play-icon" width="48" height="48" aria-hidden="true"><use href="#i-play"/></svg>
+              <span class="tag-text">
+                <span class="tag-title">Showreel 2026</span>
+                <span class="tag-meta">Play · Sound on</span>
+              </span>
+            </button>
+            <div class="floating-card">
+              <div class="eyebrow">Latest launch</div>
+              <div class="floating-card-title">Fernway, a travel app that plans like a local</div>
+            </div>
+          </div>
+
+          <div class="trusted-row" data-reveal>
+            <div class="trusted-label">Worked with teams at</div>
+            <div class="brand-name">Kilnworks</div>
+            <div class="brand-name">mossa.</div>
+            <div class="brand-name">Brightfold</div>
+            <div class="brand-name">ORRIX</div>
+            <div class="brand-name">Pell&amp;Rowe</div>
+            <div class="brand-name">fizzly</div>
+          </div>
+        </div>
+      </div>
+
+      <dialog class="showreel-modal" id="showreel-modal" aria-label="Showreel">
+        <button class="showreel-close" type="button" aria-label="Close showreel" data-showreel-close>
+          <svg width="16" height="16" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+        <video class="showreel-video" controls playsinline preload="none"
+               poster="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c%2F6b0ed6ae3eae5e5107beee9c_vantar-showreel-web_poster.0000000.jpg">
+          <source src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c%2F6b0ed6ae3eae5e5107beee9c_vantar-showreel-web_webm.webm" type="video/webm">
+          <source src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c%2F6b0ed6ae3eae5e5107beee9c_vantar-showreel-web_mp4.mp4" type="video/mp4">
+        </video>
+      </dialog>
+    </section>
+
+    <!-- ============================= MARQUEE ============================== -->
+    <section class="section-marquee" aria-label="Services at a glance">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-text">Promotional Designs</span>
+          <svg class="marquee-spark" width="26" height="26" aria-hidden="true"><use href="#i-spark"/></svg>
+          <span class="marquee-text">Brand Identity</span>
+          <svg class="marquee-spark" width="26" height="26" aria-hidden="true"><use href="#i-spark"/></svg>
+          <span class="marquee-text">Product Design</span>
+          <svg class="marquee-spark" width="26" height="26" aria-hidden="true"><use href="#i-spark"/></svg>
+          <span class="marquee-text">Website Design</span>
+          <svg class="marquee-spark" width="26" height="26" aria-hidden="true"><use href="#i-spark"/></svg>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-text">Promotional Designs</span>
+          <svg class="marquee-spark" width="26" height="26"><use href="#i-spark"/></svg>
+          <span class="marquee-text">Brand Identity</span>
+          <svg class="marquee-spark" width="26" height="26"><use href="#i-spark"/></svg>
+          <span class="marquee-text">Product Design</span>
+          <svg class="marquee-spark" width="26" height="26"><use href="#i-spark"/></svg>
+          <span class="marquee-text">Website Design</span>
+          <svg class="marquee-spark" width="26" height="26"><use href="#i-spark"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT =============================== -->
+    <section class="section-studio" id="about">
+      <div class="container">
+        <div class="studio-wrap">
+          <div class="studio-top">
+            <div class="studio-left">
+              <div class="chip" data-reveal><span class="chip-dot"></span><span>About us</span></div>
+              <h2 class="heading-large" data-reveal style="--d: .08s">Hands-on from the first sketch to the very last pixel, and every step between.</h2>
+            </div>
+            <div class="studio-right" data-reveal style="--d: .16s">
+              <p class="text-large is-relaxed">When you hire us, you get one small team that sketches, designs and builds under one roof. For bigger launches we bring in a circle of specialists we trust, so nothing falls through the cracks.</p>
+              <div class="team-row">
+                <img class="avatar" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b0f825ead812443a63_vantar-avatar-1.avif" alt="" loading="lazy">
+                <img class="avatar" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b05acc624a02a3d4cc_vantar-avatar-2.avif" alt="" loading="lazy">
+                <img class="avatar" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b1ea7a354ef1d8fb80_vantar-avatar-3.avif" alt="" loading="lazy">
+                <img class="avatar" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b1ea7a354ef1d8fb98_vantar-avatar-4.avif" alt="" loading="lazy">
+                <div class="team-label">
+                  <div class="team-title">Plus a trusted crew of 6</div>
+                  <div class="tag-meta">Design · Code · Motion · Copy</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-gallery">
+            <img class="studio-image" data-reveal
+                 src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop.avif"
+                 srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop-p-800.avif 800w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop.avif 1000w"
+                 sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
+                 alt="Futuristic portrait with glowing pink lines"
+                 loading="lazy">
+            <div class="metric-stack">
+              <div class="metric-card" data-reveal style="--d: .08s">
+                <div class="metric-number">2.5×</div>
+                <div class="metric-text">Average jump in sign-ups after a website redesign.</div>
+              </div>
+              <div class="award-card" data-reveal style="--d: .16s">
+                <div class="award-row">
+                  <div class="award-pill">Best Portfolio ×2</div>
+                  <div class="award-pill">Honorable Mention ×5</div>
+                  <div class="award-pill">Featured ×7</div>
+                </div>
+                <div class="award-title">Noticed for ideas, not just visuals.</div>
+              </div>
+            </div>
+            <img class="studio-image is-short" data-reveal style="--d: .24s"
+                 src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space.avif"
+                 srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space-p-800.avif 800w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space.avif 900w"
+                 sizes="(max-width: 991px) 100vw, 33vw"
+                 alt="Profile of a person lit against a bright green wall"
+                 loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ SERVICES ============================== -->
+    <section class="section-services" id="services">
+      <div class="container">
+        <div class="services-wrap">
+          <div class="section-header">
+            <div class="title-group">
+              <div class="chip" data-reveal><span class="chip-dot"></span><span>What we do</span></div>
+              <h2 class="heading-section" data-reveal style="--d: .08s">Everything your brand needs to launch.</h2>
+            </div>
+            <p class="text-medium" data-reveal style="--d: .16s">Book one service or bundle several. Because strategy, design and code happen in one place, ideas stay sharp from first draft to final build.</p>
+          </div>
+
+          <div class="service-list">
+            <div class="service-item" data-reveal>
+              <a class="service-row" href="promotional-designs.html">
+                <span class="service-index">01</span>
+                <h3 class="service-title">Promotional Designs</h3>
+                <div class="service-detail">
+                  <p class="service-desc">Social posts, posters and ads that get your launch, sale or event noticed.</p>
+                  <div class="tag-row">
+                    <span class="tag">Social</span>
+                    <span class="tag">Print</span>
+                    <span class="tag">Ads</span>
+                    <span class="tag">Campaigns</span>
+                  </div>
+                </div>
+                <span class="arrow-circle"><svg class="icon-medium" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
+            </div>
+            <div class="service-item" data-reveal>
+              <a class="service-row" href="brand-identity.html">
+                <span class="service-index">02</span>
+                <h3 class="service-title">Brand Identity</h3>
+                <div class="service-detail">
+                  <p class="service-desc">Naming, logos, type and guidelines that keep your brand consistent everywhere.</p>
+                  <div class="tag-row">
+                    <span class="tag">Strategy</span>
+                    <span class="tag">Logo</span>
+                    <span class="tag">Type</span>
+                    <span class="tag">Guidelines</span>
+                  </div>
+                </div>
+                <span class="arrow-circle"><svg class="icon-medium" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
+            </div>
+            <div class="service-item" data-reveal>
+              <a class="service-row" href="product-design.html">
+                <span class="service-index">03</span>
+                <h3 class="service-title">Product Design</h3>
+                <div class="service-detail">
+                  <p class="service-desc">Research-led app and dashboard design that people genuinely enjoy using.</p>
+                  <div class="tag-row">
+                    <span class="tag">Research</span>
+                    <span class="tag">Flows</span>
+                    <span class="tag">Prototypes</span>
+                    <span class="tag">Testing</span>
+                  </div>
+                </div>
+                <span class="arrow-circle"><svg class="icon-medium" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
+            </div>
+            <div class="service-item" data-reveal>
+              <a class="service-row" href="website-design.html">
+                <span class="service-index">04</span>
+                <h3 class="service-title">Website Design</h3>
+                <div class="service-detail">
+                  <p class="service-desc">Fast, flexible marketing sites that your team can update on its own.</p>
+                  <div class="tag-row">
+                    <span class="tag">Webflow</span>
+                    <span class="tag">Framer</span>
+                    <span class="tag">CMS</span>
+                    <span class="tag">SEO</span>
+                  </div>
+                </div>
+                <span class="arrow-circle"><svg class="icon-medium" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== WORK ================================ -->
+    <section class="section-work" id="work">
+      <div class="container">
+        <div class="section-stack">
+          <div class="section-header">
+            <div class="title-group">
+              <div class="chip" data-reveal><span class="chip-dot"></span><span>Recent work</span></div>
+              <h2 class="heading-section" data-reveal style="--d: .08s">Fresh off the drawing board.</h2>
+            </div>
+            <div data-reveal style="--d: .16s">
+              <a class="button is-outline" href="#work">
+                <span>View all projects</span>
+                <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="work-grid">
+            <div class="work-column">
+              <a class="work-card" href="#" data-reveal>
+                <div class="work-cover-wrap">
+                  <img class="work-cover is-tall" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395abbf40eaed7d9d1c9_6b0e38d2a08908c4c4f4d630_vantar-project-orbit.webp" alt="Fernway project cover" loading="lazy">
+                </div>
+                <div class="work-meta">
+                  <div class="work-meta-text">
+                    <h3 class="work-title">Fernway</h3>
+                    <div class="work-category">App design · iOS</div>
+                  </div>
+                  <div class="work-year">2026</div>
+                </div>
+              </a>
+              <a class="work-card" href="#" data-reveal>
+                <div class="work-cover-wrap">
+                  <img class="work-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395abbf40eaed7d9d1cf_6b0e38d3cf0625ecbdb6046c_vantar-project-halden.webp" alt="Mossa Skincare project cover" loading="lazy">
+                </div>
+                <div class="work-meta">
+                  <div class="work-meta-text">
+                    <h3 class="work-title">Mossa Skincare</h3>
+                    <div class="work-category">Packaging · 3D renders</div>
+                  </div>
+                  <div class="work-year">2025</div>
+                </div>
+              </a>
+            </div>
+
+            <div class="work-column is-offset">
+              <a class="work-card" href="#" data-reveal style="--d: .12s">
+                <div class="work-cover-wrap">
+                  <img class="work-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395abbf40eaed7d9d1cc_6b0e38d3e96ef498f5d04c6d_vantar-project-northwind.webp" alt="Kilnworks Studio project cover" loading="lazy">
+                </div>
+                <div class="work-meta">
+                  <div class="work-meta-text">
+                    <h3 class="work-title">Kilnworks Studio</h3>
+                    <div class="work-category">Website · Interactive 3D</div>
+                  </div>
+                  <div class="work-year">2026</div>
+                </div>
+              </a>
+              <a class="work-card" href="#" data-reveal style="--d: .12s">
+                <div class="work-cover-wrap">
+                  <img class="work-cover is-tall" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395bbbf40eaed7d9d229_6b0e38d303e847b1a9af08ac_vantar-project-veloura.webp" alt="Brightfold Tea project cover" loading="lazy">
+                </div>
+                <div class="work-meta">
+                  <div class="work-meta-text">
+                    <h3 class="work-title">Brightfold Tea</h3>
+                    <div class="work-category">Brand world · Art direction</div>
+                  </div>
+                  <div class="work-year">2025</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PROCESS ============================== -->
+    <section class="section-process" id="process">
+      <div class="container">
+        <div class="section-stack">
+          <div class="section-header">
+            <div class="title-group">
+              <div class="chip" data-reveal><span class="chip-dot"></span><span>How we work</span></div>
+              <h2 class="heading-section" data-reveal style="--d: .08s">From first call to launch day.</h2>
+            </div>
+            <p class="text-medium" data-reveal style="--d: .16s">Clear milestones, weekly updates and a shared workspace where you can see progress at any time.</p>
+          </div>
+
+          <div class="step-grid">
+            <div class="step-card" data-reveal>
+              <div class="step-top">
+                <div class="step-number">01</div>
+                <div class="step-duration">1–2 weeks</div>
+              </div>
+              <h3 class="step-title">Listen</h3>
+              <p class="step-desc">Calls, research and a review of what already exists, to uncover the real goal.</p>
+            </div>
+            <div class="step-card" data-reveal style="--d: .08s">
+              <div class="step-top">
+                <div class="step-number">02</div>
+                <div class="step-duration">1 week</div>
+              </div>
+              <h3 class="step-title">Plan</h3>
+              <p class="step-desc">Positioning, sitemap and a creative direction we both believe in.</p>
+            </div>
+            <div class="step-card is-accent" data-reveal style="--d: .16s">
+              <div class="step-top">
+                <div class="step-number is-ink">03</div>
+                <div class="step-duration is-ink">3–5 weeks</div>
+              </div>
+              <h3 class="step-title">Create</h3>
+              <p class="step-desc is-ink">Design and build in short rounds, with your feedback at every step.</p>
+            </div>
+            <div class="step-card" data-reveal style="--d: .24s">
+              <div class="step-top">
+                <div class="step-number">04</div>
+                <div class="step-duration">Ongoing</div>
+              </div>
+              <h3 class="step-title">Grow</h3>
+              <p class="step-desc">Launch, measure what works and keep improving it month by month.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== TESTIMONIALS =========================== -->
+    <section class="section-testimonials">
+      <div class="container">
+        <div class="section-stack">
+          <div class="section-header">
+            <div class="title-group">
+              <div class="chip" data-reveal><span class="chip-dot"></span><span>Testimonials</span></div>
+              <h2 class="heading-section" data-reveal style="--d: .08s">What our clients say after launch day.</h2>
+            </div>
+          </div>
+
+          <div class="testimonial-layout">
+            <figure class="featured-quote" data-reveal>
+              <svg class="quote-icon" width="48" height="36" aria-hidden="true"><use href="#i-quote"/></svg>
+              <blockquote class="featured-text">Brandaire rebuilt our brand, app and website in ten weeks. Bookings grew by half in the first three months, and our team finally loves showing the product to investors.</blockquote>
+              <figcaption class="author">
+                <img class="author-avatar" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e38d364b4924c363b2316_vantar-client-maya.webp" alt="" loading="lazy">
+                <span class="author-text">
+                  <span class="author-name">Priya Nair</span>
+                  <span class="author-role">Founder, Fernway</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <div class="quote-stack">
+              <figure class="quote-card" data-reveal style="--d: .1s">
+                <div class="rating" role="img" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                </div>
+                <blockquote class="quote-card-text">“Sharp questions, quick turnarounds and zero ego. Exactly what our team needed.”</blockquote>
+                <figcaption class="author is-small">
+                  <img class="author-avatar is-small" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e3aff66f460d9cd8551d8_vantar-client-daniel.webp" alt="" loading="lazy">
+                  <span class="author-text">
+                    <span class="author-name is-small">Tomás Reyes</span>
+                    <span class="author-role is-muted">Marketing Lead, Mossa Skincare</span>
+                  </span>
+                </figcaption>
+              </figure>
+              <figure class="quote-card" data-reveal style="--d: .2s">
+                <div class="rating" role="img" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                  <svg width="16" height="16" aria-hidden="true"><use href="#i-star"/></svg>
+                </div>
+                <blockquote class="quote-card-text">“Our new website loads fast, looks great and actually brings in real leads.”</blockquote>
+                <figcaption class="author is-small">
+                  <img class="author-avatar is-small" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e3aff5acc624a02a67f64_vantar-client-sofia.webp" alt="" loading="lazy">
+                  <span class="author-text">
+                    <span class="author-name is-small">Lena Fischer</span>
+                    <span class="author-role is-muted">COO, Kilnworks Studio</span>
+                  </span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== CTA ================================ -->
+    <section class="section-cta" id="contact">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <div class="chip is-dark"><span class="chip-dot"></span><span>Usually replies within a day</span></div>
+          <h2 class="cta-heading">Time to make something bold.</h2>
+          <p class="cta-text">Share a few details about your goals and timeline. We’ll get back to you with ideas, a rough plan and a clear, fixed price.</p>
+          <div class="button-row is-center">
+            <a class="button is-dark" href="mailto:hello@example.com?subject=Intro%20call">
+              <span>Book an intro call</span>
+              <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="pill-link" href="mailto:hello@example.com">hello@example.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="logo-link" href="#top" aria-label="Brandaire Studio, back to top">
+              <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+              <span class="logo-text">brandaire</span>
+            </a>
+            <p class="footer-about">A small design studio making brands, apps and sites with personality, for teams anywhere.</p>
+            <form class="newsletter-form" data-newsletter novalidate>
+              <div class="newsletter">
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <input class="newsletter-input" id="newsletter-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+                <button class="button is-submit" type="submit">Subscribe</button>
+              </div>
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <div class="footer-heading">Menu</div>
+              <a class="footer-link" href="about.html">About</a>              <a class="footer-link" href="services.html">Services</a>
+              <a class="footer-link" href="blog.html">Blog</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Social</div>
+              <a class="footer-link" href="#">Instagram</a>
+              <a class="footer-link" href="#">LinkedIn</a>
+              <a class="footer-link" href="#">Dribbble</a>
+              <a class="footer-link" href="#">Behance</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Contact</div>
+              <a class="footer-link" href="mailto:hello@example.com">hello@example.com</a>
+              <a class="footer-link" href="tel:+14155550123">+1 (415) 555-0123</a>
+              <span class="footer-link">Available worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark" aria-hidden="true">brandaire</div>
+
+        <div class="footer-bottom">
+          <div>© <span data-year>2026</span> Brandaire Studio. All rights reserved.</div>
+          <div class="footer-legal">
+            <a class="footer-legal-link" href="#">Privacy</a>
+            <a class="footer-legal-link" href="#">Terms</a>
+            <a class="footer-legal-link" href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Back to top: slides in near the end of the page. The ring fills as the
+     page scrolls (script.js). Without JavaScript it stays hidden. -->
+<a class="back-to-top" href="#top" aria-label="Back to top" data-back-to-top>
+  <svg class="back-to-top-ring" viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+    <circle class="back-to-top-track" cx="30" cy="30" r="29"/>
+    <circle class="back-to-top-progress" cx="30" cy="30" r="29" data-back-to-top-progress/>
+  </svg>
+  <span class="back-to-top-icon">
+    <svg class="icon-arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
+  </span>
+</a>
+</body>
+</html>
