@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Brandaire Studio</title>
+  <meta name="description" content="Tell Brandaire Studio about your project. We reply within one working day with honest advice and clear next steps.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23d4ff3a'/%3E%3Cpath d='M10.9 7.8v16.4' fill='none' stroke='%230a0a0c' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='19.1' r='5.1' fill='none' stroke='%230a0a0c' stroke-width='3.2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Libre Baskerville (italic) is only used for the founder's name -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Libre+Baskerville:ital@1&family=Syne:wght@500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Turns on the scroll animations. If script.js fails to load, the page
+    // is shown without them after 2.5 seconds instead of staying hidden.
+    document.documentElement.classList.add('js');
+    setTimeout(function () {
+      if (!window.__revealReady) document.documentElement.classList.remove('js');
+    }, 2500);
+  </script>
+  <!-- Smooth scrolling library: Lenis 1.3.1 (MIT licence), from the jsDelivr
+       CDN. The page still works if it doesn't load. -->
+  <script id="lenis-script" src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" integrity="sha384-HOhEGwtEOoOqYLe/uKOml49IX3btH2saMNoBxmhl7d8YdSk1Z6UIQpJ20copTA6J" crossorigin="anonymous" async></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<!--
+  PLACEHOLDER CONTENT
+  The layout follows the contact page of arounda.agency: the project form on
+  a light card, with a card about the founder beside it.
+  Placeholders: the email address, the budget ranges, the "J" badge (swap in
+  Jerry's photo when there is one) and the founder card's violet gradient
+  (it will take Jerry's own colours). "Book a call" opens an email for now:
+  point it at a booking page (Calendly, Cal.com...) once there is one. The
+  Privacy Policy link goes nowhere yet, like the footer's Privacy link.
+  The form has no server behind it: "Send message" checks the fields, then
+  opens the visitor's email app with the message already written (see
+  script.js). To receive messages without that step, connect a form service
+  such as Formspree.
+-->
+
+<!-- Icon sprite: each icon is reused below with <use href="#..."> -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 32 32">
+    <rect width="32" height="32" rx="10" fill="#D4FF3A"/>
+    <path d="M10.9 7.8v16.4" fill="none" stroke="#0A0A0C" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="16" cy="19.1" r="5.1" fill="none" stroke="#0A0A0C" stroke-width="3.2"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16">
+    <path d="M4.5 11.5l7-7M5.75 4.5h5.75v5.75" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2.5"/>
+      <path d="M3.8 7.2 12 12.8l8.2-5.6"/>
+    </g>
+  </symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24">
+    <path d="M8.2 4H5.6A1.6 1.6 0 0 0 4 5.7C4.4 13.4 10.6 19.6 18.3 20a1.6 1.6 0 0 0 1.7-1.6v-2.6a1 1 0 0 0-.8-1l-3.1-.7a1 1 0 0 0-1 .3l-1.5 1.6a12.3 12.3 0 0 1-5.6-5.6l1.6-1.5a1 1 0 0 0 .3-1L9.2 4.8a1 1 0 0 0-1-.8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  </symbol>
+  <!-- Tick in a filled circle: the circle takes the text colour, the tick
+       takes --tick-color -->
+  <symbol id="i-tick" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="12" fill="currentColor"/>
+    <path d="m7.5 12.3 3 3 6-6.3" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--tick-color, #0a0a0c)"/>
+  </symbol>
+  <symbol id="i-copy" viewBox="0 0 16 16">
+    <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="5.5" y="5.5" width="8.5" height="8.5" rx="1.75"/>
+      <path d="M10.5 5.5V3.75A1.75 1.75 0 0 0 8.75 2h-5A1.75 1.75 0 0 0 2 3.75v5c0 .97.78 1.75 1.75 1.75H5.5"/>
+    </g>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 20 20">
+    <path d="M10 16V4.5M4.75 9.75 10 4.5l5.25 5.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<div class="page-wrapper">
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-bar">
+        <a class="logo-link" href="index.html" aria-label="Brandaire Studio, home">
+          <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="logo-text">brandaire</span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Main">
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+          <a class="nav-link" href="contact.html" aria-current="page">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <!-- On this page, "Let's talk" jumps straight to the form -->
+          <a class="button" href="#project-form">
+            <span>Let’s talk</span>
+            <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================== CONTACT ============================== -->
+    <!-- The form comes first in the page, so tablets and phones show it
+         first, with the founder card underneath. On wide screens the founder
+         card sits on the left (styles.css). -->
+    <section class="section-contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-cards">
+
+          <div class="contact-form-card" id="project-form" data-reveal>
+            <h1 class="contact-title" id="contact-title" data-split style="--d: .08s">Share your project with us</h1>
+
+            <!-- Without JavaScript the browser falls back to this mailto: action -->
+            <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain" data-contact-form>
+              <!-- Each label sits inside its field and moves up once the field
+                   is in use. The input comes first so CSS can follow it; the
+                   placeholder is a single space so CSS can tell when it's empty. -->
+              <div class="contact-fields">
+                <div class="line-field">
+                  <input class="line-input" id="contact-name" name="name" type="text" placeholder=" " autocomplete="name" required>
+                  <label class="line-label" for="contact-name">Your name<span aria-hidden="true">*</span></label>
+                </div>
+                <div class="line-field">
+                  <input class="line-input" id="contact-email" name="email" type="email" placeholder=" " autocomplete="email" required>
+                  <label class="line-label" for="contact-email">Email<span aria-hidden="true">*</span></label>
+                </div>
+              </div>
+
+              <div class="choice-field" role="group" aria-labelledby="need-label">
+                <p class="choice-title" id="need-label">What do you need?</p>
+                <div class="choice-group">
+                  <label class="choice-pill"><input class="choice-input" type="checkbox" name="needs" value="Promotional designs"><span class="choice-label">Promotional designs</span></label>
+                  <label class="choice-pill"><input class="choice-input" type="checkbox" name="needs" value="Brand identity"><span class="choice-label">Brand identity</span></label>
+                  <label class="choice-pill"><input class="choice-input" type="checkbox" name="needs" value="Product design"><span class="choice-label">Product design</span></label>
+                  <label class="choice-pill"><input class="choice-input" type="checkbox" name="needs" value="Website design"><span class="choice-label">Website design</span></label>
+                  <label class="choice-pill"><input class="choice-input" type="checkbox" name="needs" value="Not sure yet"><span class="choice-label">Not sure yet</span></label>
+                </div>
+              </div>
+
+              <div class="choice-field" role="radiogroup" aria-labelledby="budget-label">
+                <p class="choice-title" id="budget-label">What is your budget?</p>
+                <div class="choice-group">
+                  <label class="choice-pill"><input class="choice-input" type="radio" name="budget" value="$5–15k"><span class="choice-label">$5–15k</span></label>
+                  <label class="choice-pill"><input class="choice-input" type="radio" name="budget" value="$15–30k"><span class="choice-label">$15–30k</span></label>
+                  <label class="choice-pill"><input class="choice-input" type="radio" name="budget" value="$30–60k"><span class="choice-label">$30–60k</span></label>
+                  <label class="choice-pill"><input class="choice-input" type="radio" name="budget" value="$60k+"><span class="choice-label">$60k+</span></label>
+                </div>
+              </div>
+
+              <div class="line-field">
+                <textarea class="line-input is-textarea" id="contact-details" name="details" placeholder=" " required></textarea>
+                <label class="line-label" for="contact-details">Tell us about your project<span aria-hidden="true">*</span></label>
+              </div>
+
+              <div class="contact-submit">
+                <p class="contact-legal">We only use your details to reply to you. See our <a href="#">Privacy Policy</a>.</p>
+                <button class="send-button" type="submit">
+                  <span class="send-button-arrow" aria-hidden="true">
+                    <svg class="icon-arrow" width="20" height="20" focusable="false"><use href="#i-arrow"/></svg>
+                  </span>
+                  <span class="send-button-label">Send message</span>
+                </button>
+              </div>
+
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="founder-card" aria-label="Who you’ll talk to" data-reveal style="--d: .08s">
+            <div class="founder-top">
+              <div class="founder">
+                <!-- Placeholder: swap the J for Jerry's photo, for example
+                     <img class="founder-avatar" src="jerry.jpg" alt=""> -->
+                <span class="founder-avatar" aria-hidden="true">J</span>
+                <p class="founder-name">Jerry</p>
+                <p class="founder-role">Founder</p>
+              </div>
+
+              <ul class="promise-list">
+                <li class="promise">
+                  <svg class="promise-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-tick"/></svg>
+                  <span>We reply within one working day</span>
+                </li>
+                <li class="promise">
+                  <svg class="promise-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-tick"/></svg>
+                  <span>Happy to sign an NDA first</span>
+                </li>
+                <li class="promise">
+                  <svg class="promise-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-tick"/></svg>
+                  <span>A free 30-minute intro call</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="founder-bottom">
+              <p class="founder-label">Project inquiries</p>
+              <div class="reach-row">
+                <a class="reach-link" href="mailto:hello@example.com">
+                  <svg class="reach-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>
+                  <span class="reach-text">hello@example.com</span>
+                </a>
+                <button class="copy-button" type="button" data-copy="hello@example.com" aria-label="Copy email address">
+                  <svg width="16" height="16" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg>
+                </button>
+                <span class="copy-note" role="status" aria-live="polite" data-copy-note></span>
+              </div>
+              <!-- Placeholder: point this at a booking page once there is one -->
+              <a class="reach-row reach-link" href="mailto:hello@example.com?subject=Book%20a%20call">
+                <svg class="reach-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
+                <span class="reach-text">Book a call</span>
+              </a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="logo-link" href="index.html" aria-label="Brandaire Studio, home">
+              <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+              <span class="logo-text">brandaire</span>
+            </a>
+            <p class="footer-about">A small design studio making brands, apps and sites with personality, for teams anywhere.</p>
+            <form class="newsletter-form" data-newsletter novalidate>
+              <div class="newsletter">
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <input class="newsletter-input" id="newsletter-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+                <button class="button is-submit" type="submit">Subscribe</button>
+              </div>
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <div class="footer-heading">Menu</div>
+              <a class="footer-link" href="about.html">About</a>
+              <a class="footer-link" href="services.html">Services</a>
+              <a class="footer-link" href="blog.html">Blog</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Social</div>
+              <a class="footer-link" href="#">Instagram</a>
+              <a class="footer-link" href="#">LinkedIn</a>
+              <a class="footer-link" href="#">Dribbble</a>
+              <a class="footer-link" href="#">Behance</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Contact</div>
+              <a class="footer-link" href="mailto:hello@example.com">hello@example.com</a>
+              <a class="footer-link" href="tel:+14155550123">+1 (415) 555-0123</a>
+              <span class="footer-link">Available worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark" aria-hidden="true">brandaire</div>
+
+        <div class="footer-bottom">
+          <div>© <span data-year>2026</span> Brandaire Studio. All rights reserved.</div>
+          <div class="footer-legal">
+            <a class="footer-legal-link" href="#">Privacy</a>
+            <a class="footer-legal-link" href="#">Terms</a>
+            <a class="footer-legal-link" href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Back to top: slides in near the end of the page. The ring fills as the
+     page scrolls (script.js). Without JavaScript it stays hidden. -->
+<a class="back-to-top" href="#top" aria-label="Back to top" data-back-to-top>
+  <svg class="back-to-top-ring" viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+    <circle class="back-to-top-track" cx="30" cy="30" r="29"/>
+    <circle class="back-to-top-progress" cx="30" cy="30" r="29" data-back-to-top-progress/>
+  </svg>
+  <span class="back-to-top-icon">
+    <svg class="icon-arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
+  </span>
+</a>
+</body>
+</html>

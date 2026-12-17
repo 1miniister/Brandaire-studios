@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Brandaire Studio</title>
+  <meta name="description" content="The story, principles and crew behind Brandaire Studio, a small design studio founded by Jerry.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23d4ff3a'/%3E%3Cpath d='M10.9 7.8v16.4' fill='none' stroke='%230a0a0c' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='19.1' r='5.1' fill='none' stroke='%230a0a0c' stroke-width='3.2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.prod.website-files.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Turns on the scroll animations. If script.js fails to load, the page
+    // is shown without them after 2.5 seconds instead of staying hidden.
+    document.documentElement.classList.add('js');
+    setTimeout(function () {
+      if (!window.__revealReady) document.documentElement.classList.remove('js');
+    }, 2500);
+  </script>
+  <!-- Smooth scrolling library: Lenis 1.3.1 (MIT licence), from the jsDelivr
+       CDN. The page still works if it doesn't load. -->
+  <script id="lenis-script" src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" integrity="sha384-HOhEGwtEOoOqYLe/uKOml49IX3btH2saMNoBxmhl7d8YdSk1Z6UIQpJ20copTA6J" crossorigin="anonymous" async></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<!--
+  PLACEHOLDER MEDIA
+  Every image is loaded straight from the original Vantar template
+  (cdn.prod.website-files.com). They belong to the template's creator, so
+  replace them with the studio's own photos before the site goes public.
+  The four crew portraits show the template's models under made-up names:
+  swap in the real crew, or remove that section.
+  The text is placeholder copy written for Brandaire Studio: edit it freely.
+-->
+
+<!-- Icon sprite: each icon is reused below with <use href="#..."> -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 32 32">
+    <rect width="32" height="32" rx="10" fill="#D4FF3A"/>
+    <path d="M10.9 7.8v16.4" fill="none" stroke="#0A0A0C" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="16" cy="19.1" r="5.1" fill="none" stroke="#0A0A0C" stroke-width="3.2"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16">
+    <path d="M4.5 11.5l7-7M5.75 4.5h5.75v5.75" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 20 20">
+    <path d="M10 16V4.5M4.75 9.75 10 4.5l5.25 5.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<div class="page-wrapper">
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-bar">
+        <a class="logo-link" href="index.html" aria-label="Brandaire Studio, home">
+          <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="logo-text">brandaire</span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Main">
+          <a class="nav-link" href="about.html" aria-current="page">About</a>          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="button" href="contact.html">
+            <span>Let’s talk</span>
+            <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="about.html" aria-current="page">About</a>      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================ PAGE HEADER ============================ -->
+    <section class="section-page-header">
+      <div class="container">
+        <div class="page-header-stack">
+          <nav class="chip" aria-label="Breadcrumb" data-reveal>
+            <span class="chip-dot"></span>
+            <span><a class="chip-link" href="index.html">Home</a> / About</span>
+          </nav>
+
+          <div class="page-title-row">
+            <h1 class="heading-page" data-split style="--d: .08s">
+              <span class="title-line">One small team,</span>
+              <span class="title-line">big on craft.</span>
+            </h1>
+            <p class="page-intro" data-reveal style="--d: .16s">We’re a small, independent design studio working from anywhere. We take on a few projects at a time, so each one gets our full attention.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ PHOTO STRIP ============================ -->
+    <section class="section-image-strip">
+      <div class="container">
+        <div class="image-strip">
+          <img class="strip-image" data-reveal
+               src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop.avif"
+               srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop-p-800.avif 800w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b17075e4b91793e62b_vantar-studio-workshop.avif 1000w"
+               sizes="(max-width: 767px) 100vw, 33vw"
+               alt="Futuristic portrait with glowing pink lines">
+          <img class="strip-image is-tall" data-reveal style="--d: .08s"
+               src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait.avif"
+               srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait-p-800.avif 800w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait-p-1080.avif 1080w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e30f1c2ac59656befcefb_vantar-hero-portrait.avif 1360w"
+               sizes="(max-width: 767px) 100vw, 33vw"
+               alt="Portrait in soft neon light, wearing clear glasses and a green sweater">
+          <img class="strip-image is-short" data-reveal style="--d: .16s"
+               src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space.avif"
+               srcset="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space-p-500.avif 500w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space-p-800.avif 800w, https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e32b150b9d1b85fe6a69a_vantar-studio-space.avif 900w"
+               sizes="(max-width: 767px) 100vw, 33vw"
+               alt="Profile of a person lit against a bright green wall">
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== STORY =============================== -->
+    <section class="section-story">
+      <div class="container">
+        <div class="story-row">
+          <div class="story-left">
+            <div class="chip" data-reveal><span class="chip-dot"></span><span>Our story</span></div>
+            <h2 class="heading-large" data-reveal style="--d: .08s">Started with one client and a sketchbook. Still fussy about details.</h2>
+          </div>
+          <div class="story-right">
+            <p class="text-large is-relaxed" data-reveal style="--d: .16s">Jerry started Brandaire in 2018, designing logos for friends between university classes. Eight years and 120 projects later, we still work the same way: directly with the people who run the business, with nobody in between.</p>
+            <p class="text-large is-relaxed" data-reveal style="--d: .24s">Most of our clients are founders and small marketing teams who really care about the details. You deal with us from the very first call to launch day and beyond.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== FACTS =============================== -->
+    <section class="section-stats" aria-label="Facts and figures">
+      <div class="container">
+        <div class="fact-grid">
+          <div class="fact-card" data-reveal>
+            <div class="fact-number">8+</div>
+            <div class="fact-label">Years of practice</div>
+          </div>
+          <div class="fact-card is-lime" data-reveal style="--d: .08s">
+            <div class="fact-number">120</div>
+            <div class="fact-label">Projects shipped</div>
+          </div>
+          <div class="fact-card" data-reveal style="--d: .16s">
+            <div class="fact-number">6</div>
+            <div class="fact-label">People in our crew</div>
+          </div>
+          <div class="fact-card is-violet" data-reveal style="--d: .24s">
+            <div class="fact-number">14</div>
+            <div class="fact-label">Awards and features</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PRINCIPLES ============================ -->
+    <section class="section-padded is-flush-top">
+      <div class="container">
+        <div class="section-stack">
+          <div class="section-header">
+            <div class="title-group">
+              <div class="chip" data-reveal><span class="chip-dot"></span><span>What we believe</span></div>
+              <h2 class="heading-section" data-reveal style="--d: .08s">Principles behind every project.</h2>
+            </div>
+            <p class="text-medium" data-reveal style="--d: .16s">Four simple rules that decide which projects we take on and how we run each one, week by week.</p>
+          </div>
+
+          <div class="value-grid">
+            <div class="value-card" data-reveal>
+              <div class="value-number">01</div>
+              <h3 class="value-title">Details matter</h3>
+              <p class="value-text">The small touches are the part people remember.</p>
+            </div>
+            <div class="value-card" data-reveal style="--d: .08s">
+              <div class="value-number">02</div>
+              <h3 class="value-title">Direct to the makers</h3>
+              <p class="value-text">No go-betweens. You talk to the people doing the work.</p>
+            </div>
+            <div class="value-card" data-reveal style="--d: .16s">
+              <div class="value-number">03</div>
+              <h3 class="value-title">Clear from day one</h3>
+              <p class="value-text">Fixed prices, clear scope and no hidden extras.</p>
+            </div>
+            <div class="value-card" data-reveal style="--d: .24s">
+              <div class="value-number">04</div>
+              <h3 class="value-title">Launch, then learn</h3>
+              <p class="value-text">Ship early, watch real users and keep improving.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ CREW =============================== -->
+    <section class="section-padded is-flush-top">
+      <div class="container">
+        <div class="section-stack">
+          <div class="section-header">
+            <div class="title-group">
+              <div class="chip" data-reveal><span class="chip-dot"></span><span>Our crew</span></div>
+              <h2 class="heading-section" data-reveal style="--d: .08s">The crew behind bigger launches.</h2>
+            </div>
+            <div data-reveal style="--d: .16s">
+              <a class="button is-outline" href="mailto:hello@example.com?subject=Joining%20the%20crew">
+                <span>Join the crew</span>
+                <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="team-grid">
+            <div class="team-card" data-reveal>
+              <img class="team-photo" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e41b15191ab0aba2d39f0_vantar-team-arif.avif" alt="Portrait of Alex Rivera" loading="lazy">
+              <div class="team-meta">
+                <h3 class="team-name">Alex Rivera</h3>
+                <div class="team-role">Copywriter &amp; brand strategist</div>
+              </div>
+            </div>
+            <div class="team-card" data-reveal style="--d: .08s">
+              <img class="team-photo" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e41b108c75e02ff4447ee_vantar-team-nadia.avif" alt="Portrait of Nadia Brooks" loading="lazy">
+              <div class="team-meta">
+                <h3 class="team-name">Nadia Brooks</h3>
+                <div class="team-role">Product designer</div>
+              </div>
+            </div>
+            <div class="team-card" data-reveal style="--d: .16s">
+              <img class="team-photo" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e41b2b7e520039d3642b0_vantar-team-mei.avif" alt="Portrait of Leo Park" loading="lazy">
+              <div class="team-meta">
+                <h3 class="team-name">Leo Park</h3>
+                <div class="team-role">Front-end developer</div>
+              </div>
+            </div>
+            <div class="team-card" data-reveal style="--d: .24s">
+              <img class="team-photo" src="https://cdn.prod.website-files.com/6b0e2d69d734c9e6a330372c/6b0e41b26d5d51c5fa738691_vantar-team-rui.avif" alt="Portrait of Mia Sato" loading="lazy">
+              <div class="team-meta">
+                <h3 class="team-name">Mia Sato</h3>
+                <div class="team-role">Promotional designer</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ RECOGNITION ============================ -->
+    <section class="section-padded is-flush-top">
+      <div class="container">
+        <div class="section-stack is-compact">
+          <div class="title-group">
+            <div class="chip" data-reveal><span class="chip-dot"></span><span>Recognition</span></div>
+            <h2 class="heading-section" data-reveal style="--d: .08s">Small wins worth mentioning.</h2>
+          </div>
+
+          <ul class="award-list">
+            <li class="award-item" data-reveal>
+              <h3 class="award-name">Lumen Web Awards</h3>
+              <div class="award-detail">Best Portfolio ×2</div>
+              <div class="award-year">2023 — 2026</div>
+            </li>
+            <li class="award-item" data-reveal>
+              <h3 class="award-name">Interface Ledger</h3>
+              <div class="award-detail">Honorable Mention ×5</div>
+              <div class="award-year">2020 — 2025</div>
+            </li>
+            <li class="award-item" data-reveal>
+              <h3 class="award-name">Grid &amp; Glyph</h3>
+              <div class="award-detail">Featured in Branding ×4</div>
+              <div class="award-year">2019 — 2026</div>
+            </li>
+            <li class="award-item" data-reveal>
+              <h3 class="award-name">Studio Dispatch</h3>
+              <div class="award-detail">Featured Designer ×3</div>
+              <div class="award-year">2024, 2025</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== CTA ================================ -->
+    <section class="section-cta" id="contact">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <div class="chip is-dark"><span class="chip-dot"></span><span>Usually replies within a day</span></div>
+          <h2 class="cta-heading">Ready to build something big?</h2>
+          <p class="cta-text">Send a few lines about your project, budget and timeline. We’ll reply with honest questions, first ideas and a clear, fixed price.</p>
+          <div class="button-row is-center">
+            <a class="button is-dark" href="mailto:hello@example.com?subject=Intro%20call">
+              <span>Book a 30-min call</span>
+              <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="pill-link" href="mailto:hello@example.com">hello@example.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="logo-link" href="index.html" aria-label="Brandaire Studio, home">
+              <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+              <span class="logo-text">brandaire</span>
+            </a>
+            <p class="footer-about">A small design studio making brands, apps and sites with personality, for teams anywhere.</p>
+            <form class="newsletter-form" data-newsletter novalidate>
+              <div class="newsletter">
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <input class="newsletter-input" id="newsletter-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+                <button class="button is-submit" type="submit">Subscribe</button>
+              </div>
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <div class="footer-heading">Menu</div>
+              <a class="footer-link" href="about.html" aria-current="page">About</a>              <a class="footer-link" href="services.html">Services</a>
+              <a class="footer-link" href="blog.html">Blog</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Social</div>
+              <a class="footer-link" href="#">Instagram</a>
+              <a class="footer-link" href="#">LinkedIn</a>
+              <a class="footer-link" href="#">Dribbble</a>
+              <a class="footer-link" href="#">Behance</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Contact</div>
+              <a class="footer-link" href="mailto:hello@example.com">hello@example.com</a>
+              <a class="footer-link" href="tel:+14155550123">+1 (415) 555-0123</a>
+              <span class="footer-link">Available worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark" aria-hidden="true">brandaire</div>
+
+        <div class="footer-bottom">
+          <div>© <span data-year>2026</span> Brandaire Studio. All rights reserved.</div>
+          <div class="footer-legal">
+            <a class="footer-legal-link" href="#">Privacy</a>
+            <a class="footer-legal-link" href="#">Terms</a>
+            <a class="footer-legal-link" href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Back to top: slides in near the end of the page. The ring fills as the
+     page scrolls (script.js). Without JavaScript it stays hidden. -->
+<a class="back-to-top" href="#top" aria-label="Back to top" data-back-to-top>
+  <svg class="back-to-top-ring" viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+    <circle class="back-to-top-track" cx="30" cy="30" r="29"/>
+    <circle class="back-to-top-progress" cx="30" cy="30" r="29" data-back-to-top-progress/>
+  </svg>
+  <span class="back-to-top-icon">
+    <svg class="icon-arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
+  </span>
+</a>
+</body>
+</html>

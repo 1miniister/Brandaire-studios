@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog · Brandaire Studio</title>
+  <meta name="description" content="Project stories, honest lessons and design opinions from Brandaire Studio. A new post every two weeks.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23d4ff3a'/%3E%3Cpath d='M10.9 7.8v16.4' fill='none' stroke='%230a0a0c' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='19.1' r='5.1' fill='none' stroke='%230a0a0c' stroke-width='3.2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.prod.website-files.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@500;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Turns on the scroll animations. If script.js fails to load, the page
+    // is shown without them after 2.5 seconds instead of staying hidden.
+    document.documentElement.classList.add('js');
+    setTimeout(function () {
+      if (!window.__revealReady) document.documentElement.classList.remove('js');
+    }, 2500);
+  </script>
+  <!-- Smooth scrolling library: Lenis 1.3.1 (MIT licence), from the jsDelivr
+       CDN. The page still works if it doesn't load. -->
+  <script id="lenis-script" src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js" integrity="sha384-HOhEGwtEOoOqYLe/uKOml49IX3btH2saMNoBxmhl7d8YdSk1Z6UIQpJ20copTA6J" crossorigin="anonymous" async></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<!--
+  PLACEHOLDER CONTENT
+  The seven post photos are loaded straight from the original Vantar template
+  (cdn.prod.website-files.com). They belong to the template's creator, so
+  replace them with the studio's own images before the site goes public.
+  The posts themselves are made up: there are no article pages yet, so the
+  cards and the "Read article" button don't open anything. When an article
+  page exists, turn each card into a link and give the button an href.
+  The newsletter form only shows a thank-you message: connect it to a
+  mailing service before collecting real sign-ups (see script.js).
+-->
+
+<!-- Icon sprite: each icon is reused below with <use href="#..."> -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 32 32">
+    <rect width="32" height="32" rx="10" fill="#D4FF3A"/>
+    <path d="M10.9 7.8v16.4" fill="none" stroke="#0A0A0C" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="16" cy="19.1" r="5.1" fill="none" stroke="#0A0A0C" stroke-width="3.2"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 16 16">
+    <path d="M4.5 11.5l7-7M5.75 4.5h5.75v5.75" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 20 20">
+    <path d="M10 16V4.5M4.75 9.75 10 4.5l5.25 5.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<div class="page-wrapper">
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-bar">
+        <a class="logo-link" href="index.html" aria-label="Brandaire Studio, home">
+          <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="logo-text">brandaire</span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Main">
+          <a class="nav-link" href="about.html">About</a>          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="blog.html" aria-current="page">Blog</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="button" href="contact.html">
+            <span>Let’s talk</span>
+            <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </a>
+          <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="about.html">About</a>      <a href="services.html">Services</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================ PAGE HEADER ============================ -->
+    <section class="section-page-header">
+      <div class="container">
+        <div class="page-header-stack">
+          <nav class="chip" aria-label="Breadcrumb" data-reveal>
+            <span class="chip-dot"></span>
+            <span><a class="chip-link" href="index.html">Home</a> / Blog</span>
+          </nav>
+
+          <div class="page-title-row">
+            <h1 class="heading-page" data-split style="--d: .08s">What we’re learning.</h1>
+            <p class="page-intro" data-reveal style="--d: .16s">Project stories, honest lessons and the odd strong opinion about fonts. A new post every two weeks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================== FEATURED POST =========================== -->
+    <section class="section-featured-post" aria-label="Featured post">
+      <div class="container">
+        <article class="post-feature" data-reveal>
+          <img class="post-feature-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e569cf48e3935e830c47c_6b0e30f1c2ac59656befcefb_vantar-hero-portrait.avif" alt="">
+          <div class="post-feature-text">
+            <div class="post-meta-row">
+              <span class="plan-tag is-lime">Featured</span>
+              <div class="post-meta"><span>Branding</span><span class="meta-dot"></span><span>8 min read</span></div>
+            </div>
+            <h2 class="post-feature-title">Why a clear voice matters more than a shiny new logo</h2>
+            <p class="post-feature-excerpt">A new logo can’t fix a fuzzy message. Here is the simple workshop we use to find what makes a company different, then turn it into words and visuals.</p>
+            <div class="post-author">
+              <!-- Jerry's initial stands in for a photo -->
+              <span class="post-avatar" aria-hidden="true">J</span>
+              <div class="post-author-text">
+                <span class="post-author-name">Jerry</span>
+                <time class="post-author-date" datetime="2026-10-14">Oct 14, 2026</time>
+              </div>
+            </div>
+            <!-- Placeholder link: add href="..." when the article page exists -->
+            <a class="button is-outline">
+              <span>Read article</span>
+              <span class="button-icon"><svg class="icon-arrow" width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================= ALL POSTS ============================= -->
+    <section class="section-padded is-flush-top" aria-label="More posts">
+      <div class="container">
+        <!-- Topic tabs: each button shows only the posts whose data-topic
+             matches its data-filter. They need JavaScript, so they stay
+             hidden without it. -->
+        <div class="topic-tabs" role="group" aria-label="Show posts by topic" data-topic-tabs data-reveal>
+          <button class="topic-tab" type="button" data-filter="all" aria-pressed="true">All topics</button>
+          <button class="topic-tab" type="button" data-filter="branding" aria-pressed="false">Branding</button>
+          <button class="topic-tab" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="topic-tab" type="button" data-filter="product" aria-pressed="false">Product</button>
+          <button class="topic-tab" type="button" data-filter="motion" aria-pressed="false">Motion</button>
+          <button class="topic-tab" type="button" data-filter="studio-life" aria-pressed="false">Studio life</button>
+        </div>
+        <p class="sr-only" role="status" aria-live="polite" data-topic-status></p>
+
+        <div class="post-grid" data-post-grid data-back-to-top-from>
+
+          <article class="post-card" data-topic="web" data-reveal>
+            <div class="post-cover-frame">
+              <img class="post-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395abbf40eaed7d9d1cc_6b0e38d3e96ef498f5d04c6d_vantar-project-northwind.webp" alt="" loading="lazy">
+            </div>
+            <div class="post-meta"><span>Web</span><span class="meta-dot"></span><span>5 min read</span></div>
+            <h3 class="post-title">Fast websites win: our checklist for launch day</h3>
+            <time class="post-date" datetime="2026-10-02">Oct 2, 2026</time>
+          </article>
+
+          <article class="post-card" data-topic="branding" data-reveal style="--d: .08s">
+            <div class="post-cover-frame">
+              <img class="post-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395abbf40eaed7d9d1cf_6b0e38d3cf0625ecbdb6046c_vantar-project-halden.webp" alt="" loading="lazy">
+            </div>
+            <div class="post-meta"><span>Branding</span><span class="meta-dot"></span><span>6 min read</span></div>
+            <h3 class="post-title">How to brief a studio and get the work you need</h3>
+            <time class="post-date" datetime="2026-09-18">Sep 18, 2026</time>
+          </article>
+
+          <article class="post-card" data-topic="product" data-reveal style="--d: .16s">
+            <div class="post-cover-frame">
+              <img class="post-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395bbbf40eaed7d9d223_6b0e30f124651fca873b0517_vantar-showreel.avif" alt="" loading="lazy">
+            </div>
+            <div class="post-meta"><span>Product</span><span class="meta-dot"></span><span>4 min read</span></div>
+            <h3 class="post-title">Five small UX fixes that make any app feel easier</h3>
+            <time class="post-date" datetime="2026-09-04">Sep 4, 2026</time>
+          </article>
+
+          <article class="post-card" data-topic="motion" data-reveal>
+            <div class="post-cover-frame">
+              <img class="post-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395bbbf40eaed7d9d229_6b0e38d303e847b1a9af08ac_vantar-project-veloura.webp" alt="" loading="lazy">
+            </div>
+            <div class="post-meta"><span>Motion</span><span class="meta-dot"></span><span>7 min read</span></div>
+            <h3 class="post-title">Bringing a logo to life without a big animation budget</h3>
+            <time class="post-date" datetime="2026-08-21">Aug 21, 2026</time>
+          </article>
+
+          <article class="post-card" data-topic="studio-life" data-reveal style="--d: .08s">
+            <div class="post-cover-frame">
+              <img class="post-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395abbf40eaed7d9d160_6b0e30f1954a7c98ac4b1328_vantar-hero-capsule.avif" alt="" loading="lazy">
+            </div>
+            <div class="post-meta"><span>Studio life</span><span class="meta-dot"></span><span>5 min read</span></div>
+            <h3 class="post-title">What a normal week looks like inside our studio</h3>
+            <time class="post-date" datetime="2026-08-07">Aug 7, 2026</time>
+          </article>
+
+          <article class="post-card" data-topic="branding" data-reveal style="--d: .16s">
+            <div class="post-cover-frame">
+              <img class="post-cover" src="https://cdn.prod.website-files.com/6b0e3826d8050ef6550a2dd3/6b0e395cbbf40eaed7d9d247_6b0e32b150b9d1b85fe6a69a_vantar-studio-space.avif" alt="" loading="lazy">
+            </div>
+            <div class="post-meta"><span>Branding</span><span class="meta-dot"></span><span>6 min read</span></div>
+            <h3 class="post-title">Picking a company name: the steps we always follow</h3>
+            <time class="post-date" datetime="2026-07-24">Jul 24, 2026</time>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= NEWSLETTER ============================= -->
+    <section class="section-padded is-flush-top" aria-label="Newsletter">
+      <div class="container">
+        <div class="subscribe-card" data-reveal>
+          <div class="subscribe-text">
+            <h2 class="subscribe-title">Fresh ideas, once a month.</h2>
+            <p class="subscribe-copy">Project stories, free templates and lessons from real work. No spam, and it’s easy to leave.</p>
+          </div>
+          <form class="subscribe-form" data-newsletter novalidate>
+            <div class="subscribe-field">
+              <label class="sr-only" for="subscribe-email">Email address</label>
+              <input class="subscribe-input" id="subscribe-email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+              <button class="button is-submit" type="submit">Subscribe</button>
+            </div>
+            <p class="form-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="logo-link" href="index.html" aria-label="Brandaire Studio, home">
+              <svg class="logo-mark" width="32" height="32" aria-hidden="true"><use href="#i-logo"/></svg>
+              <span class="logo-text">brandaire</span>
+            </a>
+            <p class="footer-about">A small design studio making brands, apps and sites with personality, for teams anywhere.</p>
+            <form class="newsletter-form" data-newsletter novalidate>
+              <div class="newsletter">
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <input class="newsletter-input" id="newsletter-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+                <button class="button is-submit" type="submit">Subscribe</button>
+              </div>
+              <p class="form-message" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="footer-columns">
+            <div class="footer-col">
+              <div class="footer-heading">Menu</div>
+              <a class="footer-link" href="about.html">About</a>              <a class="footer-link" href="services.html">Services</a>
+              <a class="footer-link" href="blog.html" aria-current="page">Blog</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Social</div>
+              <a class="footer-link" href="#">Instagram</a>
+              <a class="footer-link" href="#">LinkedIn</a>
+              <a class="footer-link" href="#">Dribbble</a>
+              <a class="footer-link" href="#">Behance</a>
+            </div>
+            <div class="footer-col">
+              <div class="footer-heading">Contact</div>
+              <a class="footer-link" href="mailto:hello@example.com">hello@example.com</a>
+              <a class="footer-link" href="tel:+14155550123">+1 (415) 555-0123</a>
+              <span class="footer-link">Available worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark" aria-hidden="true">brandaire</div>
+
+        <div class="footer-bottom">
+          <div>© <span data-year>2026</span> Brandaire Studio. All rights reserved.</div>
+          <div class="footer-legal">
+            <a class="footer-legal-link" href="#">Privacy</a>
+            <a class="footer-legal-link" href="#">Terms</a>
+            <a class="footer-legal-link" href="#">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Back to top: slides in near the end of the posts. The ring fills as the
+     page scrolls (script.js). Without JavaScript it stays hidden. -->
+<a class="back-to-top" href="#top" aria-label="Back to top" data-back-to-top>
+  <svg class="back-to-top-ring" viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+    <circle class="back-to-top-track" cx="30" cy="30" r="29"/>
+    <circle class="back-to-top-progress" cx="30" cy="30" r="29" data-back-to-top-progress/>
+  </svg>
+  <span class="back-to-top-icon">
+    <svg class="icon-arrow" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
+  </span>
+</a>
+</body>
+</html>
