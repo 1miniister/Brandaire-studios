@@ -101,8 +101,6 @@
   --row-title-w: 480px; /* fits "Promotional Designs" on one line */
   --arrow-btn: 56px;
   --work-offset: 120px;
-  --cover-short: 420px;
-  --cover-tall: 560px;
   --avatar-lg: 56px;
   --quote-stack-w: 520px;
 
@@ -180,8 +178,6 @@
     --studio-short: 320px;
     --arrow-btn: 48px;
     --work-offset: 80px;
-    --cover-short: 340px;
-    --cover-tall: 440px;
     --avatar-lg: 52px;
   }
 }
@@ -233,8 +229,6 @@
     --studio-short: 280px;
     --arrow-btn: 44px;
     --work-offset: 0px;
-    --cover-short: 360px;
-    --cover-tall: 360px;
     --avatar-lg: 48px;
   }
 }
@@ -278,8 +272,6 @@
     --float-w: 220px;
     --studio-tall: 320px;
     --studio-short: 260px;
-    --cover-short: 300px;
-    --cover-tall: 300px;
   }
 }
 
@@ -1350,15 +1342,14 @@ button {
   background-color: var(--surface);
 }
 
+/* Covers keep the shape of a Behance cover (808 × 632), so the studio's
+   projects show whole. The second column still starts lower (--work-offset). */
 .work-cover {
   width: 100%;
-  height: var(--cover-short);
+  height: auto;
+  aspect-ratio: 808 / 632;
   object-fit: cover;
   transition: transform .7s var(--ease-out);
-}
-
-.work-cover.is-tall {
-  height: var(--cover-tall);
 }
 
 .work-card:hover .work-cover {
@@ -4173,15 +4164,21 @@ span.split-word {
 }
 
 .work-item {
+  position: relative;
   display: flex;
   flex-direction: column;
 }
 
-/* Rounded window for the picture (isolation keeps the corners clipped in
-   Safari) */
+/* A page with a single project shows it across the whole work column */
+.work-item:only-child {
+  grid-column: 1 / -1;
+}
+
+/* Rounded window for the picture, in the shape of a Behance cover (808 × 632)
+   so covers show whole (isolation keeps the corners clipped in Safari) */
 .work-item-media {
   overflow: hidden;
-  aspect-ratio: 54 / 53;
+  aspect-ratio: 808 / 632;
   border-radius: var(--r-md);
   background-color: var(--surface);
   isolation: isolate;
@@ -4191,6 +4188,36 @@ span.split-word {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* The picture zooms in a little while the mouse is on the card */
+.work-item:hover .work-item-media img {
+  transform: scale(1.04);
+}
+
+/* Each project opens on Behance. The title's link stretches over the whole
+   card, so a click anywhere on it works, and its focus ring goes round the
+   card. */
+.work-item-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.work-item-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: var(--r-md);
+}
+
+.work-item-link:focus-visible {
+  outline: none;
+}
+
+.work-item-link:focus-visible::after {
+  outline: 2px solid var(--lime);
+  outline-offset: 6px;
 }
 
 .work-item-title {
@@ -4235,6 +4262,10 @@ span.split-word {
 @media (prefers-reduced-motion: no-preference) {
   .book-button-arrow {
     transition: border-radius .25s ease, background-color .35s ease;
+  }
+
+  .work-item-media img {
+    transition: transform .7s var(--ease-out);
   }
 }
 
